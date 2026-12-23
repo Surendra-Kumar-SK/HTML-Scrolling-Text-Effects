@@ -23,6 +23,7 @@ This project demonstrates different scrolling text effects using HTML. It includ
 
 ## video
   Demo video 
+  <video controls src="20261223-1343-51.6425699-1.mp4" title="Title"></video>
 <video controls src="20261223-1343-51.6425699.mp4" title="video"></video>
 
 ## Project Structure
